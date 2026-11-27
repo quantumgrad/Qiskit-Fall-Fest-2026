@@ -11,7 +11,7 @@ Welcome, builders! Below are explanations and problem statements you can build a
 * Or solve the Advanced level requirements in WQCC Planner (complete all 3 notebooks), or in BasQ Challenge Tutorials (VQE, QAOA or Trotterization) 
 
 ## ✅ Key Rules & Judging:
-* All code and design assets must be created during the hacking window (Nov 27th to Nov 29th at 17 CET) 
+* All code and design assets must be created during the hacking window (Nov 27th to Nov 29th at 17:00 CET) 
 * When you finish your project do not forget to fill out the submission form for the hackathon.
 * You can find Judging Criteria on this page https://www.quantumgrad.com/qiskit-fall-fest-2026/hackathon
 
