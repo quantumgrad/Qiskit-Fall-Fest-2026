@@ -1,4 +1,4 @@
-# 📢 Quantum Grad Qiskit Fall Fest Hackathon — Official Prompts & Track Explanations
+## 📢 Quantum Grad Qiskit Fall Fest Hackathon — Official Prompts & Track Explanations
 
 Welcome, builders! Below are explanations and problem statements you can build around during the hackathon. 
 
