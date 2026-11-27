@@ -15,4 +15,4 @@ Welcome, builders! Below are explanations and problem statements you can build a
 * When you finish your project do not forget to fill out the submission form for the hackathon.
 * You can find Judging Criteria on this page https://www.quantumgrad.com/qiskit-fall-fest-2026/hackathon
 
-Drop your questions in #questions, #hackathon or head to #team-formation to find a squad!
+Drop your questions in #questions, #hackathon or head to #find-a-team to find a squad!
