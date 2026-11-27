@@ -14,7 +14,8 @@ pip install qiskit qiskit-aer matplotlib jupyterlab
 * 📁 **`notebooks/`** — Jupyter Notebooks containing learning material
 * In this repository you can find previous and current official **[Qiskit Fall Fest learning material](https://github.com/Q-Bees/Qiskit-Fall-Fest)**
 * In this repository is a **[Qiskit fundamentals course](https://github.com/JoeyRogers-svg/Qiskit-fundamentals/blob/main)** organised by Sebastian E. Grodzietzki, IBM Quantum Ambassador Leader DACH with his student Joey Rogers
-* And in this repository is learning material for our [**IQM Coding Days**](https://github.com/Q-Bees/IQM-2026-Summer-School)
+* In this repository is learning material for our [**IQM Coding Days**](https://github.com/Q-Bees/IQM-2026-Summer-School)
+* And here are all informations about our [**Hackathon starting on Nov 27th**] (https://github.com/quantumgrad/Qiskit-Fall-Fest-2026/blob/main/QFF26-hackathon-prompts/readme.md)
 * 📄 **`README.md`** — Project overview and setup instructions (this file).
 
 
